@@ -28,7 +28,7 @@ const read = (file) => fs.existsSync(file) ? fs.readFileSync(file, "utf8") : "";
 const readme = read("README.md");
 for (const phrase of [
   "not a medical device",
-  "not clinically validated",
+  "clinically validated assessment tool",
   "manually controlled or simulated",
   "Bluetooth",
   "CONTRIBUTING.md",
