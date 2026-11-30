@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use EPG-CP in research, please cite the repository and specify the version or commit used."
+title: "EPG-CP: Wireless EPG-CP Smart Palate and Speech Analysis System"
+type: software
+authors:
+  - family-names: Tk
+    given-names: Adithyan
+repository-code: "https://github.com/aether56tk/EPG-CP"
+abstract: "An early-stage browser-based research software prototype for EPG-inspired palate configuration, tongue-palate contact visualization, and speech session documentation."
+keywords:
+  - electropalatography
+  - speech science
+  - speech-language pathology
+  - research software
+  - articulatory phonetics
+license: "NOASSERTION"
